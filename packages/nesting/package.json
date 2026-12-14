@@ -1,0 +1,19 @@
+{
+  "name": "nesting",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sheet imposition + gang-job placement for carton dielines. Zero runtime deps.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "carton-core": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

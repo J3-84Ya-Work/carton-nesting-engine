@@ -1,0 +1,25 @@
+{
+  "name": "dieline-io",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Import/export dielines: SVG -> classified mm segments, feeds carton-core fitTemplate.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "carton-core": "*",
+    "pdfjs-dist": "^4.10.38",
+    "svgpath": "^2.6.0",
+    "svgson": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "nesting": "*",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
